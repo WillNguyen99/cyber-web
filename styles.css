@@ -1,0 +1,134 @@
+.wrapper{
+background-color: rgb(54, 17, 17)
+
+}
+h1{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+.box{
+    background-color: rgb(21, 21, 109);
+    color: white;
+    width: 250px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    border-radius: 20px;
+    border-color: aliceblue;
+    border-style: solid;
+    border-width: 3px;
+}
+.box p{
+    font-size: 20px;
+    line-height: 1.2;
+    text-align: center;
+    position: absolute;
+    top: 140px;
+    word-wrap: break-word;
+}
+.box p1{
+    font-size: 15px;
+    line-height: 1.2;
+    text-align: center;
+    word-wrap: break-word;
+}
+@media screen and (max-width: 800px) and (min-width: 301px){
+    .container{
+        flex-direction: column;
+
+    }
+}
+
+.topnav{
+    background-color: #0f0f0f;
+    display: flex;
+    gap: 12px;
+    padding: 10px 15px;
+}
+.topnav a{
+    color: #fff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 4px 8px;
+}
+
+.topnav a:hover{
+    background-color: #333;
+    border-radius: 4px;
+}
+
+
+.footer{
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: #0f0f0f;
+    font-size: 14px;
+}
+
+
+.threats-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.threat-card{
+    background: rgb(21, 21, 109);
+    border: 2px solid white;
+    border-radius: 14px;
+    width: 250px;
+    color: white;
+    text-align: center;
+    padding-bottom: 15px;
+}
+.threat-card img{
+    width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.threat-card h2{
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+
+.tips-layout{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+.tip-box{
+    background: rgba(255,255,255,0.1);
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 250px;
+    color: white;
+    padding: 15px;
+}
+
+
+@media screen and (max-width: 800px){
+    .threats-container,
+    .tips-layout{
+        flex-direction: column;
+        align-items: center;
+    }
+    .topnav{
+        flex-wrap: wrap;
+    }
+}
